@@ -5,5 +5,5 @@ version: v2.1.0
 author: 雨蓝紫
 support_platforms:
   - aiocqhttp
-# repo: https://github.com/Soulter/helloworld
+repo: https://github.com/Rain-0x01-39/astrbot_plugin_hashgate
 # astrbot_version: ">=4.16"
