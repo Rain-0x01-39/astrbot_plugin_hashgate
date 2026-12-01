@@ -1,0 +1,37 @@
+{
+  "verify_group": {
+    "description": "启用hash验证的群聊",
+    "type": "template_list",
+    "templates": {
+      "template_1": {
+        "name": "验证",
+        "items": {
+          "group_id": {
+            "description": "群号",
+            "type": "string",
+            "default": "976177610"
+          },
+          "repo": {
+            "description": "仓库",
+            "type": "string",
+            "default": "NapNeko/NapCatQQ",
+            "hint": "owner/name 格式"
+          },
+          "branch_name": {
+            "description": "分支",
+            "type": "string",
+            "default": "main"
+          }
+        }
+      }
+    }
+  },
+  "github_pat": {
+    "description": "GitHub PAT",
+    "type": "string",
+    "secret": true,
+    "obvious_hint": true,
+    "hint": "留空则无鉴权，无鉴权时有60次/小时限制，可能429",
+    "default": ""
+  }
+}

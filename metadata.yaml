@@ -1,0 +1,9 @@
+name: astrbot_plugin_hashgate
+display_name: 看门喵
+desc: 监听加群申请，按群配置校验对应仓库/分支的最新 commit hash
+version: v2.1.0
+author: 雨蓝紫
+support_platforms:
+  - aiocqhttp
+# repo: https://github.com/Soulter/helloworld
+# astrbot_version: ">=4.16"
