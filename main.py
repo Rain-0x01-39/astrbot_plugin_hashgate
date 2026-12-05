@@ -74,7 +74,8 @@ class HashGate(Star):
     async def on_request(self, event: AstrMessageEvent):
         if event.get_platform_name() != "aiocqhttp":
             return
-        assert isinstance(event, AiocqhttpMessageEvent)
+        if not isinstance(event, AiocqhttpMessageEvent):
+            return
         client = event.bot
         raw = event.message_obj.raw_message
         if not isinstance(raw, dict):
